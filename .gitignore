@@ -1,0 +1,40 @@
+# Secrets — never commit
+.env
+.env.local
+.env.*.local
+
+# Build artifacts
+.build/
+SlapTalk.app/
+*.dSYM/
+*.dmg
+.dmg_staging/
+
+# Synthesized audio (regenerate via `python3 generate_audio.py`)
+audio/*.wav
+manifest.json
+
+# Voice cloning source samples — these are user-owned source clips,
+# not safe for a public repo (copyright). Keep them local.
+voice_samples/
+
+# Cloned voice IDs are tied to your private Smallest.ai account
+voice_clones.json
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# SwiftPM
+Package.resolved

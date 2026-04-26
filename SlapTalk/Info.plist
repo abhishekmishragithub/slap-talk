@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key><string>en</string>
+    <key>CFBundleDisplayName</key><string>SlapTalk</string>
+    <key>CFBundleExecutable</key><string>SlapTalk</string>
+    <key>CFBundleIconFile</key><string></string>
+    <key>CFBundleIdentifier</key><string>ai.smallest.slap-talk</string>
+    <key>CFBundleInfoDictionaryVersion</key><string>6.0</string>
+    <key>CFBundleName</key><string>SlapTalk</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>0.1</string>
+    <key>CFBundleVersion</key><string>1</string>
+    <key>LSApplicationCategoryType</key><string>public.app-category.entertainment</string>
+    <key>LSMinimumSystemVersion</key><string>13.0</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>SlapTalk listens for impacts on your laptop so it can react to your slaps with expressive voice lines. No audio is recorded or sent anywhere.</string>
+    <key>NSCameraUsageDescription</key>
+    <string>Optional. If you turn on Camera Gate in Settings, SlapTalk uses the camera to check whether you're in front of the screen — the character stays quiet when you're away. Frames are processed locally and never recorded or sent anywhere.</string>
+    <key>NSPrincipalClass</key><string>NSApplication</string>
+</dict>
+</plist>
